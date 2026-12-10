@@ -6,7 +6,7 @@ from functools import cached_property
 from google.adk.models.google_llm import Gemini
 from google.genai import Client
 
-MODEL_NAME = "gemini-3.6-flash"
+MODEL_NAME = "gemini-4-hydrogen"
 DEFAULT_MODEL_LOCATION = "global"
 
 

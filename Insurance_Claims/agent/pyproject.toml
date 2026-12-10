@@ -8,6 +8,7 @@ dependencies = [
   "claims-core==0.1.0",
   # Workflow serialization on Agent Engine requires ADK 2.7 or later.
   "google-adk[gcp]>=2.7.0,<3",
+  "google-genai>=2.34.0,<3",
   "google-cloud-aiplatform[agent_engines]>=1.112.0,<2",
 ]
 
