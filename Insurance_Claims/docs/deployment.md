@@ -28,7 +28,7 @@ application artifacts, while the evidence bucket contains claim data.
   a Firestore database, and grant IAM roles. If you do not administer the
   project, have an administrator run the provisioning and IAM sections.
 - A Vertex AI Agent Engine region. The examples use `us-central1`. The
-  configured `gemini-3.6-flash` model is served from the Vertex AI `global`
+  configured `gemini-4-hydrogen` model is served from the Vertex AI `global`
   endpoint, so the agent pins its model client to `global` regardless of the
   Agent Engine region (override with `CLAIMS_MODEL_LOCATION` if needed).
 
@@ -407,7 +407,7 @@ either GCS bucket.
 | Firestore `403` | The active ADC user and runtime service account both need `roles/datastore.user`. |
 | Evidence upload/download `403` | Both identities need `roles/storage.objectUser` on the evidence bucket. |
 | ADC or quota-project error | Repeat `gcloud auth application-default login` and set the ADC quota project. |
-| Model or location error (`Publisher model ... was not found`) | The portal returns HTTP 502 with the agent's error. `gemini-3.6-flash` is only served from the `global` endpoint; the agent routes model calls there via `CLAIMS_MODEL_LOCATION` (default `global`). Keep `GOOGLE_CLOUD_LOCATION` and the deployed resource location identical. |
+| Model or location error (`Publisher model ... was not found`) | The portal returns HTTP 502 with the agent's error. `gemini-4-hydrogen` is only served from the `global` endpoint; the agent routes model calls there via `CLAIMS_MODEL_LOCATION` (default `global`). Keep `GOOGLE_CLOUD_LOCATION` and the deployed resource location identical. |
 | Portal uses old configuration | Restart both portal processes after changing `.env`; the remote agent client is cached in-process. |
 
 IAM changes can take a short time to propagate. Avoid downloading service
