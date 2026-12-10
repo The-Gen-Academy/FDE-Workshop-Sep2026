@@ -41,3 +41,7 @@ dist/
 .install-tmp/
 .python-runtimes/
 .hydrogen-update-tmp/
+
+# Explicit application and tutorial environment files
+/ADK Tutorial/.env
+/Insurance_Claims/.env
