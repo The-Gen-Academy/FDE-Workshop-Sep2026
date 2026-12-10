@@ -33,3 +33,15 @@ dist/
 .vscode/
 .idea/
 .DS_Store
+
+# Local dependency and deployment scratch directories
+.venv-deploy/
+.venv_blocked_backup/
+.uv-cache/
+.install-tmp/
+.python-runtimes/
+.hydrogen-update-tmp/
+
+# Explicit application and tutorial environment files
+/ADK Tutorial/.env
+/Insurance_Claims/.env
